@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+*.csv
+*.data
+*.test
+*.names
+*.zip
+
+*.pkl
+*.joblib
